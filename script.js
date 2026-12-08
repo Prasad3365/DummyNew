@@ -1,7 +1,7 @@
 let bucketArray = [];
 let wishInput = document.getElementById('wish');
 let dateTimeInput = document.getElementById('dt');
-let mainDiv = document.getElementById('list')
+let mainDiv = document.getElementById('list');
 
 function checkEmpty(){
     if(bucketArray.length == 0){
