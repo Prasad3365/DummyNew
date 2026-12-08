@@ -2,7 +2,7 @@ let bucketArray = [];
 let wishInput = document.getElementById('wish');
 let dateTimeInput = document.getElementById('dt');
 let mainDiv = document.getElementById('list');
-
+// Added by Prabhu
 function checkEmpty(){
     if(bucketArray.length == 0){
         const para = document.createElement('p');
